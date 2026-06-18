@@ -92,4 +92,11 @@ public class AccountController : Controller
     {
         return View();
     }
+
+    [HttpPost]
+    public IActionResult CambiarContrasena(string usuario, string contrasena, string nuevaContrasena)
+    {
+
+        return View();
+    }
 }
