@@ -1,0 +1,39 @@
+@model LoginModel.Models.Login
+
+<link rel="stylesheet" href="~/css/login.css" />
+
+<div>
+    <div class="header_login">
+        <img src="~/Images/ImgLogo_Cliente.png" alt="logo del cliente MCCOLLECT" id="logo_cliente" />
+		<img src="~/Images/mccollect_text.png" alt="logo texto MCCOLLECT" id="logo_texto" />
+		<img src="~/Images/mccollect_only_logo.png" alt="logo unico MCCOLLECT" id="logo_unico" />
+    </div>
+
+    <div>
+        <div id="divLogin">
+            <form asp-action="Login" asp-controller="Account" method="post">
+
+                <label>Usuario</label>
+                <input asp-for="Usuario" />
+
+                <label>Contraseña</label>
+                <input asp-for="Contrasena" type="password" />
+
+                <button type="submit">
+                    Ingresar
+                </button>
+
+            </form>
+
+            @if(ViewBag.Error != null)
+            {
+                <p>@ViewBag.Error</p>
+            }
+        </div>
+
+        <div id="divLogo">
+            <h1>Logo empresarial</h1>
+        </div>
+    </div>
+
+</div>

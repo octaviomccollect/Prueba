@@ -1,0 +1,29 @@
+@model LoginModel.Models.Login
+
+<div>
+	<div>
+		<h1>Cambio de contraseña</h1>
+	</div>
+	<div>
+        <div id="divCombioContrasena">
+            <form asp-action="CambioContrasena" asp-controller="Account" method="post">
+
+                <label>Nueva contraseña</label>
+                <input asp-for="Contrasena" />
+
+                <label>Confirme contraseña</label>
+                <input asp-for="Contrasena" type="password" />
+
+                <button type="submit">
+                    Cambiar
+                </button>
+
+            </form>
+
+            @if (ViewBag.Error != null)
+            {
+                <p>@ViewBag.Error</p>
+            }
+        </div>
+	</div>
+</div>
